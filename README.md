@@ -112,5 +112,3 @@ For detailed findings and recommendations, refer to [Business Insights](insights
 ## Author
 
 **Akanksha Yadav**
-
-[GitHub Profile](https://github.com/akankshaay)
